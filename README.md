@@ -1,5 +1,7 @@
 # Cigar Cloud UI - Case Study
 
+[![Live Demo](https://img.shields.io/badge/demo-live-success?style=flat-square)](https://cigar-cloud.netlify.app/)
+
 A modern, responsive Next.js application showcasing the Cigar Cloud case study with advanced animations, dark mode support, and a beautiful gradient-based UI.
 
 ## Features
